@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agon Website</title>
+
+  <!-- Typed.js Library -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <!-- External CSS -->
+   
+  <link rel="stylesheet" href="/css/testing.css">
+</head>
+<body>
+  <!-- Floating Navbar -->
+  <header class="floating-navbar">
+  <div class="logo"><a href="/html/index.html"><img src="/logo/logo.jpeg" alt="mentoraexlogo"></a></div>  
+  <div class="company-name">entoraex</div>
+  <nav>
+    <ul>
+      <li><a href="/html/students.html">For students</a></li>
+      <li><a href="/html/companies.html">For companies</a></li>
+      <li><a href="/html/plans.html">Plans</a></li>
+      <li><a href="/html/about.html">About</a></li>
+      <li><a href="/html/services.html">Services</a></li>
+      <li><a href="/html/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+<div class="auth-buttons">
+    <a href="/html/login.html" class="btn login-btn">Login</a>
+    <a href="/html/signup.html" class="btn signup-btn">Sign Up</a>
+  </div>
+</header>
+  
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>
+          Welcome to Mentoraex <br>
+          <span id="element"></span>
+        </h1>
+        <p>"Unlock your potential, shape your future."</p>
+        <a href="/html/registration.html" class="cta-btn">Register for free</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Typed.js Script -->
+  <script>
+    
+    var typed = new Typed('#element', {
+      strings: [
+        "Platform where excellence meets opportunity.",
+        "Connecting talent with opportunity.",
+        "Empowering students, elevating careers.",
+        
+      ],
+      typeSpeed: 60,
+      backSpeed: 40,
+      backDelay: 1500,
+      loop: true
+    });
+
+  </script>
+</body>
+</html>

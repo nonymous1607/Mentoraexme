@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/signup.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="signup">
+        <div class="signup-form">
+            <h1>Sign Up</h1>
+            <p>Just couple of minutes.</p>
+            <hr>
+
+            <form action="">
+                <div>
+                    <input type="text" placeholder="First Name" required>
+                    <input type="text" placeholder="Last Name" required>
+                </div>
+                <div>
+                    <input type="email tel" placeholder="Mobile number or email address" required>
+                    <div>
+                        <input type="password" placeholder="New password" required>
+
+                    </div>
+                    <div class="dob">
+                        Date of birth
+                    </div>
+                    <div class="date-of-birth">
+                        <select name="day" id="day" required>
+                            <option value="" disabled selected>Day</option>
+                            <!-- Day options will be populated by JavaScript -->
+                        </select>
+                        <select name="month" id="month" required>
+                            <option value="" disabled selected>Month</option>
+                            <option value="1">Jan</option>
+                            <option value="2">Feb</option>
+                            <option value="3">Mar</option>
+                            <option value="4">Apr</option>
+                            <option value="5">May</option>
+                            <option value="6">Jun</option>
+                            <option value="7">Jul</option>
+                            <option value="8">Aug</option>
+                            <option value="9">Sep</option>
+                            <option value="10">Oct</option>
+                            <option value="11">Nov</option>
+                            <option value="12">Dec</option>
+                        </select>
+                        <select name="year" id="year" required>
+                            <option value="" disabled selected>Year</option>
+                            <!-- Year options will be populated by JavaScript -->
+                        </select>
+                    </div>
+                    <div class="gender">
+                        Gender
+                    </div>
+                    <div class="gender-value">
+                        <label class="gender-option">
+                            <input type="radio" name="gender" value="female" required>
+                            Female
+                        </label>
+
+                        <label class="gender-option">
+                            <input type="radio" name="gender" value="male" required>
+                            Male
+                        </label>
+
+                        <label class="gender-option">
+                            <input type="radio" name="gender" value="custom" required>
+                            Custom
+                        </label>
+                    </div>
+
+                   <!--  <span>People who use our services may have uploaded your contact information to Facebook.
+                        <a href="#">Learn more.</a></span>
+
+                    <br> <br>
+                    <span>
+                        By clicking Sign Up, you agree to our <a href="#">Terms, Privacy Policy</a> and <a
+                            href="#">Cookies Policy</a>. You may receive SMS notifications from us and can opt out at
+                        any time.
+                    </span>-->
+                    <div>
+                        <button type="submit">Sign Up</button>
+                    </div>
+
+
+
+            </form>
+        </div>
+    </div>
+    <script>
+        // Populate day options
+        const daySelect = document.getElementById('day');
+        for (let i = 1; i <= 31; i++) {
+            const option = document.createElement('option');
+            option.value = i;
+            option.textContent = i;
+            daySelect.appendChild(option);
+        }
+
+        // Populate year options
+        const yearSelect = document.getElementById('year');
+        const currentYear = new Date().getFullYear();
+        for (let i = currentYear; i >= 1900; i--) {
+            const option = document.createElement('option');
+            option.value = i;
+            option.textContent = i;
+            yearSelect.appendChild(option);
+        }
+    </script>
+</body>
+
+</html>

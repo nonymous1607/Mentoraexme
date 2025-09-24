@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="/css/login.css"/>
+  <title>Login Flow</title>
+</head>
+<body>
+  <div class="container">
+    <div class="login-box">
+      <form action="#" id="loginForm">
+        <!-- Step 1: Email -->
+        <div class="form-step active" id="emailStep">
+          <div class="login-title">
+            <h2>Login</h2>
+            <p>Please login to use the platform</p>
+          </div>
+          <div class="input-box">
+            <input type="email" class="user-email" id="email" required />
+            <label for="email">Email</label>
+          </div>
+          <div class="forgot">
+            <a href="#">Forgot email?</a>
+          </div>
+          <div class="guest-mode">
+            <p>Not your computer? Use guest mode to login privately.</p>
+            <a href="#">Learn more</a>
+          </div>
+          <div class="btn-box">
+            <a href="/html/signup.html">Create account</a>
+            <button type="button" id="nextToPassword">Next</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Password -->
+        <div class="form-step" id="passwordStep">
+          <div class="login-title">
+            <h2>Welcome</h2>
+           <p id="emailDisplay"></p>
+          </div>
+          <div class="input-box">
+            <input type="password" class="password" required />
+            <label for="password">Password</label>
+          </div>
+          <div class="forgot show">
+<a href="#">Forgot password?</a>
+<label><input type="checkbox"
+class="checkbox-pass"> Show
+password</label>
+</div>
+          
+          <div class="btn-box">
+            <a href="#" id="backToEmail">Back</a>
+            <button type="submit">Login</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="/script/login.js"></script>
+</body>
+</html>

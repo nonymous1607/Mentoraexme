@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: #f4f7fb; /* clean neutral background */
+}
+
+.container {
+  max-width: 700px;
+  width: 100%;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5eaf0;
+}
+
+.container .title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #2d3748;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.container .title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  width: 40px;
+  border-radius: 2px;
+  background: #4a90e2; /* professional blue accent */
+}
+
+.container form .user-details {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px 0 12px 0;
+  justify-content: space-between;
+}
+
+form .user-details .input-box {
+  margin-bottom: 18px;
+  width: calc(100% / 2 - 20px);
+}
+
+.user-details .input-box .details {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.user-details .input-box input {
+  height: 45px;
+  width: 100%;
+  outline: none;
+  border-radius: 6px;
+  border: 1px solid #d1d9e6;
+  padding-left: 14px;
+  font-size: 15px;
+  background-color: #fdfdfd;
+  transition: all 0.3s ease;
+}
+
+.user-details .input-box input:focus,
+.user-details .input-box input:valid {
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.3);
+}
+
+form .button {
+  height: 48px;
+  margin: 40px 0 10px;
+}
+
+form .button input {
+  height: 100%;
+  width: 100%;
+  outline: none;
+  color: #fff;
+  border: none;
+  font-size: 17px;
+  font-weight: 500;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+  background: #4a90e2; /* solid professional blue */
+  transition: background 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+form .button input:hover {
+  background: #357abd;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 584px) {
+  .container {
+    max-width: 100%;
+  }
+  form .user-details .input-box {
+    margin-bottom: 15px;
+    width: 100%;
+  }
+  .container form .user-details {
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  .user-details::-webkit-scrollbar {
+    width: 5px;
+  }
+}
